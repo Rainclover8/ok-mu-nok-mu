@@ -1,0 +1,11 @@
+{
+  "name": "ok-mu-nok-mu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild kaynak/main.js --bundle --minify --format=esm --outfile=app.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

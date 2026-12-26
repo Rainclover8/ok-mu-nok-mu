@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ok mu Nok mu? İki kişilik uyum testi</title><meta name="description" content="Yan yana geçin, aynı anda başparmakla cevap verin, uyumunuzu görün. Videoyu indirip paylaşın.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="stil.css"></head><body><main>
+<div id="sahne"><canvas id="c" width="720" height="1280" aria-label="Oyun ekranı"></canvas><video id="v" playsinline muted hidden></video>
+<div id="giris"><h1>Ok mu<br>Nok mu?</h1><p>Yan yana geçin. Soru çıkınca üçten geriye sayılır, ikiniz de başparmağınızı yukarı ya da aşağı tutun.</p>
+<div id="paket" role="group" aria-label="Soru paketi"></div><button id="kamera" class="ana">Kamerayla oyna</button><button id="dokun">Dokunarak oyna</button><label><input type="checkbox" id="kayit" checked> Oyunu video olarak kaydet</label><label><input type="checkbox" id="mik"> Sesimizi de kaydet</label><small>Görüntü ve ses cihazınızdan çıkmaz.</small></div>
+<div id="tus" hidden><div><button data-k="0" data-d="1" aria-label="Soldaki: ok">Ok</button><button data-k="0" data-d="-1" aria-label="Soldaki: nok">Nok</button></div><div><button data-k="1" data-d="1" aria-label="Sağdaki: ok">Ok</button><button data-k="1" data-d="-1" aria-label="Sağdaki: nok">Nok</button></div></div>
+<div id="son" hidden><a id="indir" hidden>Videoyu indir</a><button id="yine" class="ana">Yeni sorularla oyna</button><button id="degis">Paketi değiştir</button></div></div>
+<p id="durum" role="status"></p></main><script type="module" src="app.js"></script></body></html>
